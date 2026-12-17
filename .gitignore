@@ -1,0 +1,21 @@
+</> gitignore
+# React
+node_modules/
+dist/
+.env
+.env.local
+
+# Spring Boot
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
