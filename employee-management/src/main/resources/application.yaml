@@ -1,0 +1,23 @@
+
+
+
+spring:
+  application:
+    name: employee-management
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/employee_management
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
+  logging:
+    level:
+      org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: TRACE

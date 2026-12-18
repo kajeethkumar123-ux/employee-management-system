@@ -16,6 +16,25 @@ target/
 # OS
 .DS_Store
 Thumbs.db
+ 
+# Eclipse workspace
+.metadata/
+**/.metadata/
+.env
+.env.local
+
+# Spring Boot
+target/
+*.class
+
+# IDE
+.vscode/
+.idea/
+.metadata/
+**/.metadata/
+# OS
+.DS_Store
+Thumbs.db
 
 
 
